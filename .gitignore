@@ -1,0 +1,4 @@
+healthenv
+.env
+__pycache__
+data
